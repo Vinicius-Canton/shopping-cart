@@ -1,0 +1,15 @@
+{
+  "name": "shopee-cart",
+  "version": "1.0.0",
+  "description": "back-end shoppe",
+  "license": "ISC",
+  "author": "Vinicius Canton",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
